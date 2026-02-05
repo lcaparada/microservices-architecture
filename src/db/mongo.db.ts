@@ -23,4 +23,6 @@ class MongoDb {
   }
 }
 
-export const mongoDb = new MongoDb(process.env.MONGO_URI || "mongodb://localhost:27017");
+export const mongoDb = new MongoDb(
+  process.env.MONGO_URI || "mongodb://localhost:27017"
+);
